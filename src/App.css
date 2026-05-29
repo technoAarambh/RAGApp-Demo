@@ -1,0 +1,43 @@
+.app {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+}
+
+h1 {
+  color: #0078d4;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  background-color: #0078d4;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+button:disabled {
+  background-color: #9bbbd4;
+  cursor: not-allowed;
+}
+
+.success {
+  margin-top: 25px;
+  padding: 15px;
+  background-color: #e6fffa;
+  border-left: 5px solid #00a36c;
+  color: #065f46;
+}
+
+.error {
+  margin-top: 25px;
+  padding: 15px;
+  background-color: #ffe6e6;
+  border-left: 5px solid #e63946;
+  color: #7f1d1d;
+}
